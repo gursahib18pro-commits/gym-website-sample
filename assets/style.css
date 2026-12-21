@@ -248,3 +248,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 body{padding-bottom:66px}
 }
 @media(prefers-reduced-motion:reduce){.review-card{animation:none}}
+
+
+/* Mobile sticky CTA: softly rounded corners */
+@media(max-width:580px){.mobile-cta{border-radius:12px}}
