@@ -157,7 +157,7 @@ footer a{display:block;margin:8px 0}
 .copyright{border-top:1px solid #292b30;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;color:#777;font-size:10px}
 @media(max-width:900px){
 .navlinks{display:none;position:absolute;top:82px;left:0;right:0;padding:24px 5%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
-.navlinks.open{display:flex}.menu{display:block}.navtools>.btn{display:none}
+.navlinks.open{display:flex}.menu{display:block}.navtools>.btn{display:inline-flex;padding:10px 12px;font-size:9px;letter-spacing:.7px;white-space:nowrap}
 .grid2,.info-grid{grid-template-columns:1fr}
 .cards,.trainer-grid{grid-template-columns:repeat(2,1fr)}
 .section-head{align-items:start;flex-direction:column}
