@@ -4,11 +4,11 @@ const links=document.querySelector('.navlinks');
 if(menu&&links){
  menu.addEventListener('click',()=>{
   const open=links.classList.toggle('open');
-  menu.textContent=open?'CLOSE':'MENU';
+  menu.textContent=open?'✕':'☰';
   menu.setAttribute('aria-expanded',String(open));
  });
  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
-  links.classList.remove('open');menu.textContent='MENU';menu.setAttribute('aria-expanded','false');
+  links.classList.remove('open');menu.textContent='☰';menu.setAttribute('aria-expanded','false');
  }));
 }
 // ACTIVE NAVIGATION
@@ -21,11 +21,11 @@ const theme=document.querySelector('.theme');
 const savedTheme=localStorage.getItem('muscle-touch-theme');
 if(savedTheme==='light')document.body.classList.add('light');
 if(theme){
- theme.textContent=document.body.classList.contains('light')?'DARK':'LIGHT';
+ theme.textContent=document.body.classList.contains('light')?'☾':'☼';
  theme.addEventListener('click',()=>{
   document.body.classList.toggle('light');
   const light=document.body.classList.contains('light');
-  theme.textContent=light?'DARK':'LIGHT';
+  theme.textContent=light?'☾':'☼';
   localStorage.setItem('muscle-touch-theme',light?'light':'dark');
  });
 }
