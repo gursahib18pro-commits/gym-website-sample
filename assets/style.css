@@ -252,3 +252,9 @@ body{padding-bottom:66px}
 
 /* Mobile sticky CTA: softly rounded corners */
 @media(max-width:580px){.mobile-cta{border-radius:12px}}
+
+
+/* Review navigation: consistent vector arrows on every platform */
+.review-prev,.review-next{display:grid;place-items:center;padding:0;line-height:1;}
+.review-prev svg,.review-next svg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.review-prev:focus-visible,.review-next:focus-visible{outline:2px solid var(--red);outline-offset:4px;}
