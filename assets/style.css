@@ -255,6 +255,6 @@ body{padding-bottom:66px}
 
 
 /* Review navigation: consistent vector arrows on every platform */
-.review-prev,.review-next{display:grid;place-items:center;padding:0;line-height:1;}
+.review-prev,.review-next{display:grid;place-items:center;padding:0;line-height:1;color:#fff;}
 .review-prev svg,.review-next svg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
 .review-prev:focus-visible,.review-next:focus-visible{outline:2px solid var(--red);outline-offset:4px;}
